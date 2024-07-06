@@ -1,0 +1,118 @@
+{
+  "project_info": {
+    "project_number": "667358786059",
+    "project_id": "loan-calculator-lite-pro",
+    "storage_bucket": "loan-calculator-lite-pro.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:667358786059:android:28348b4780815bf4700d0e",
+        "android_client_info": {
+          "package_name": "com.loancalc.lite"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "667358786059-bf5r8a5jaeav7k5dhdltsfkhlpfpf5bd.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCBsvs3rRxWV4KeZUOReq4SuwiM0raG0rY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "667358786059-bf5r8a5jaeav7k5dhdltsfkhlpfpf5bd.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "667358786059-r114jnr5ufj41d3904gm2ljldg3k29ru.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.qcm.tipsCalc"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:667358786059:android:400f8601cc48295f700d0e",
+        "android_client_info": {
+          "package_name": "com.loancalc.pro"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "667358786059-bf5r8a5jaeav7k5dhdltsfkhlpfpf5bd.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCBsvs3rRxWV4KeZUOReq4SuwiM0raG0rY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "667358786059-bf5r8a5jaeav7k5dhdltsfkhlpfpf5bd.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "667358786059-r114jnr5ufj41d3904gm2ljldg3k29ru.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.qcm.tipsCalc"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:667358786059:android:313ef68d4cbae7d3700d0e",
+        "android_client_info": {
+          "package_name": "com.qcm.tips_calc"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "667358786059-bf5r8a5jaeav7k5dhdltsfkhlpfpf5bd.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCBsvs3rRxWV4KeZUOReq4SuwiM0raG0rY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "667358786059-bf5r8a5jaeav7k5dhdltsfkhlpfpf5bd.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "667358786059-r114jnr5ufj41d3904gm2ljldg3k29ru.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.qcm.tipsCalc"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

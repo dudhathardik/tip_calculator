@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CLIENT_ID</key>
+	<string>667358786059-722pst265bqh558mkr2b6c9nj41r9jio.apps.googleusercontent.com</string>
+	<key>REVERSED_CLIENT_ID</key>
+	<string>com.googleusercontent.apps.667358786059-722pst265bqh558mkr2b6c9nj41r9jio</string>
+	<key>API_KEY</key>
+	<string>AIzaSyCobA3i58zGmkyInBWzlnsMhRX-t2WkwM0</string>
+	<key>GCM_SENDER_ID</key>
+	<string>667358786059</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.atharav.tipsCalc</string>
+	<key>PROJECT_ID</key>
+	<string>loan-calculator-lite-pro</string>
+	<key>STORAGE_BUCKET</key>
+	<string>loan-calculator-lite-pro.appspot.com</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:667358786059:ios:e15dfe89ecb402ad700d0e</string>
+</dict>
+</plist>
