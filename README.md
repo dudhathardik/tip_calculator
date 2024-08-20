@@ -1,16 +1,52 @@
-# tips_calc
+# Tip Calculator
 
-A new Flutter project.
+A simple and versatile tip calculator written in Dart. This project helps in calculating the tip amount, total bill, and allows splitting the bill among multiple people with adjustable share percentages.
 
-## Getting Started
+## Features
 
-This project is a starting point for a Flutter application.
+- Input the bill amount.
+- Select the tip percentage.
+- Calculate the tip amount.
+- Display the total bill amount including the tip.
+- Split the total amount between multiple persons.
+- Adjust each person's share percentage.
 
-A few resources to get you started if this is your first Flutter project:
+## Installation
 
-- [Lab: Write your first Flutter app](https://flutter.dev/docs/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://flutter.dev/docs/cookbook)
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/dudhathardik/tip_calculator.git
+   ```
 
-For help getting started with Flutter, view our
-[online documentation](https://flutter.dev/docs), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+2. Navigate to the project directory:
+   ```bash
+   cd tip_calculator
+   ```
+
+3. Install the dependencies:
+   ```bash
+   flutter pub get
+   ```
+
+## Usage
+
+1. Run the app:
+   ```bash
+   flutter run
+   ```
+
+2. Enter the bill amount.
+
+3. Select the tip percentage.
+
+4. Adjust the number of people and their respective share percentages.
+
+5. The app will display the tip amount, total bill, and each person’s share.
+
+## Contributing
+
+Feel free to fork this project, submit issues, or send pull requests.
+
+## License
+
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
